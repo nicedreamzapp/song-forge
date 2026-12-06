@@ -8,6 +8,10 @@ No big-tech AI cloud, no subscription, no API keys. Songs render on my own hardw
 
 ### [![Download on the App Store](https://img.shields.io/badge/Download_on_the-App_Store-0D96F6?style=for-the-badge&logo=apple&logoColor=white)](https://apps.apple.com/us/app/id6788616929) [![Get it on Google Play](https://img.shields.io/badge/Get_it_on-Google_Play-01875f?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.nicedreamz.ownatune) [![Downloads, both stores](https://img.shields.io/endpoint?url=https%3A%2F%2Fnicedreamzwholesale.com%2Fsoftware%2Fbadge-song-forge.json&style=for-the-badge&logo=appstore&logoColor=white&labelColor=1a7f37)](https://nicedreamzwholesale.com/software/#apps)
 
+[![Song Forge: make a full song from an idea](https://img.youtube.com/vi/gnetYTa_FeY/hqdefault.jpg)](https://www.youtube.com/watch?v=gnetYTa_FeY)
+
+*Watch: make a full song from an idea.*
+
 **Get Song Forge on [iPhone](https://apps.apple.com/us/app/id6788616929) or [Android](https://play.google.com/store/apps/details?id=com.nicedreamz.ownatune)**: free, 10 songs on the house. No subscription, no account, no email.
 
 <img src="ios/docs/appstore/1_make_songs.png" width="180" alt="Make songs"> <img src="ios/docs/appstore/2_describe_it.png" width="180" alt="Describe it"> <img src="ios/docs/appstore/3_forging.png" width="180" alt="Forging"> <img src="ios/docs/appstore/4_pricing.png" width="180" alt="Pricing">
