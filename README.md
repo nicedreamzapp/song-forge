@@ -83,3 +83,14 @@ The Android port. Source in [`android/`](android/). Build with `cd android && ./
 
 <img src="https://raw.githubusercontent.com/nicedreamzapp/song-forge/504f937eb88b8212f8f9a50c5d7de2efa95d0d37/assets/readme/s03-rule.svg" width="100%" alt="">
 
+<!-- ND-MORE:START -->
+
+---
+
+### More from Nice Dreamz LLC
+
+This project is one of many open source tools, apps and hardware builds from Nice Dreamz LLC.
+
+**[See every project and app →](https://nicedreamzwholesale.com/software/)** · [This project's page](https://nicedreamzwholesale.com/software/song-forge/) · [Local AI models](https://nicedreamzwholesale.com/software/local-ai-models/) · [Work with me](https://nicedreamzwholesale.com/software/work-with-me/) · [claude-code-local](https://github.com/nicedreamzapp/claude-code-local)
+
+<!-- ND-MORE:END -->
